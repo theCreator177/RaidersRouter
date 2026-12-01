@@ -348,7 +348,7 @@
     "eslint-plugin-sonarjs": "^4.1.0",
     "fast-check": "^4.8.0",
     "fumadocs-mdx": "^15.0.7",
-    "glob": "^13.0.6",
+    "glob": "^14.0.6",
     "httpyac": "^6.16.7",
     "husky": "^9.1.7",
     "jscpd": "^4.2.5",
